@@ -1,1 +1,2 @@
-`conda install -c r r-essentials`
+at cmd
+`# conda install -c r r-essentials`
