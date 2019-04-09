@@ -10,6 +10,5 @@ BiocManager::install("siggenes", version = "3.8")
 
 `
 source("http://bioconductor.org/biocLite.R")
-
 biocLite("samr")
 `
